@@ -1,0 +1,20 @@
+## Interface: 16001
+## Title: AucTrends
+## Notes: Item price trend tracker, hourly/weekly analytics, AH price history with filters
+## Author: lamecode
+## Version: 1.0.0
+## Dependencies: Auctionator
+## SavedVariables: AUCTRENDS_DB, AUCTRENDS_CONFIG
+## SavedVariablesPerCharacter: AUCTRENDS_CHAR_CONFIG
+## IconTexture: Interface\AddOns\AucTrends\trend.png
+
+Core\Constants.lua
+Core\Utils.lua
+Core\OutlierFilter.lua
+Core\Database.lua
+UI\Theme.lua
+UI\GraphWidget.lua
+UI\MainFrame.lua
+UI\MinimapButton.lua
+UI\AuctionTab.lua
+Core\Init.lua
